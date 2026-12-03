@@ -59,7 +59,7 @@ Drag tiles to reorder them. With the folder open, **Ctrl+F** searches inside it,
 
 Menu names above are the mod’s English strings. The mod also provides Italian, Spanish, French and German labels.
 
-Each Windows account has its own folders. Disabling the mod preserves their contents. When deleting a folder pinned by an older build or disabling the mod, it asks Explorer to unpin legacy icons. If one remains, right-click it and choose **Unpin from taskbar**.
+Each Windows account has its own folders. When you delete a folder, Stacks asks Windows to remove its old pin only if the shortcut identifies that folder uniquely. If its icon remains, hold Shift, right-click it and choose **Unpin from taskbar**. Updating or disabling Stacks preserves your folders and leaves Windows pins in place.
 
 ## Get the mod
 
@@ -67,7 +67,7 @@ Each Windows account has its own folders. Disabling the mod preserves their cont
 2. Open **Settings** in Windhawk and enable **Show external mods (experimental)**. Confirm the notice.
 3. In **Explore**, search for **Taskbar Folders** or **Taskbar Stacks**. Open **Details** for the entry by **mamt104**. Choose **Install**, read the external-mod notice and confirm if you want to proceed.
 
-The external catalog lists **Windows 11 Taskbar Folders 1.0** as of December 3, 2026. **Taskbar Stacks – App Folders 1.0.15** is the version submitted for review. The mod ID is `taskbar-folders-xaml`. The placement and click instructions below describe the submitted version. [Submission and review status](https://github.com/ramensoftware/windhawk-mods/pull/7969)
+This guide describes **Taskbar Stacks – App Folders 1.0.16**. The mod ID is `taskbar-folders-xaml`. The external catalog may show an earlier version while the submission is under review. [Submission and review status](https://github.com/ramensoftware/windhawk-mods/pull/7969)
 
 <details>
 <summary>Try the submitted version in Windhawk</summary>
